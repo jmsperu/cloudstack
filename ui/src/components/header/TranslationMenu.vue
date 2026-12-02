@@ -36,6 +36,7 @@
         <a-menu-item key="es" value="esES">Español</a-menu-item>
         <a-menu-item key="fr_FR" value="frFR">Français</a-menu-item>
         <a-menu-item key="it_IT" value="itIT">Italiano</a-menu-item>
+        <a-menu-item key="sw" value="sw">Kiswahili</a-menu-item>
         <a-menu-item key="hu" value="huHU">Magyar</a-menu-item>
         <a-menu-item key="nl_NL" value="nlNL">Nederlands</a-menu-item>
         <a-menu-item key="nb_NO" value="nbNO">Norsk</a-menu-item>
